@@ -1,0 +1,1 @@
+import type {CapacitorConfig} from '@capacitor/cli'; const config:CapacitorConfig={appId:'br.com.animeplay.app',appName:'Anime Play',webDir:'dist',server:{androidScheme:'https'},android:{allowMixedContent:false}}; export default config;
